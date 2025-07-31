@@ -1,0 +1,17 @@
+{
+  "name": "url-shortener",
+  "version": "1.0.0",
+  "description": "A full-stack URL shortener application",
+  "scripts": {
+    "dev": "./start-dev.sh",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "build:all": "cd backend && npm run build && cd ../frontend && npm run build",
+    "start:backend": "cd backend && npm run dev",
+    "start:frontend": "cd frontend && npm start",
+    "docker:build": "docker build -t url-shortener .",
+    "docker:run": "docker run -p 3000:3000 -p 3001:3001 url-shortener"
+  },
+  "keywords": ["url-shortener", "react", "nodejs", "typescript"],
+  "author": "",
+  "license": "MIT"
+}
